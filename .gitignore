@@ -1,0 +1,10 @@
+node_modules/
+out/
+dist/
+.DS_Store
+*.log
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.zip
